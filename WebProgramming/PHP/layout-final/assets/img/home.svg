@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<style>
+@keyframes k1{0%,4%{transform:scaleY(0)} 14%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)}}
+#h0{transform-box:fill-box;transform-origin:center bottom;animation:k1 8s ease-out infinite}
+@keyframes k2{0%,11%{transform:scaleY(0)} 21%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)}}
+#h1{transform-box:fill-box;transform-origin:center bottom;animation:k2 8s ease-out infinite}
+@keyframes k3{0%,18%{transform:scaleY(0)} 28%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)}}
+#h2{transform-box:fill-box;transform-origin:center bottom;animation:k3 8s ease-out infinite}
+@keyframes k4{0%,25%{transform:scaleY(0)} 35%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)}}
+#h3{transform-box:fill-box;transform-origin:center bottom;animation:k4 8s ease-out infinite}
+@keyframes k5{0%,32%{transform:scaleY(0)} 42%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)}}
+#h4{transform-box:fill-box;transform-origin:center bottom;animation:k5 8s ease-out infinite}
+@keyframes k6{0%,42%{stroke-dashoffset:1} 62%,92%{stroke-dashoffset:0} 100%{stroke-dashoffset:1}}
+#hl{transform-box:fill-box;transform-origin:center;animation:k6 8s ease-out infinite}
+@keyframes k7{0%,60%{opacity:0;transform:scale(.4)} 66%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#hd{transform-box:fill-box;transform-origin:center;animation:k7 8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="300" rx="14" fill="#EAF3F3"/>
+<rect x="110" y="48" width="260" height="164" rx="8" fill="#fff" stroke="#0B1F3A" stroke-width="4"/>
+<rect x="76" y="214" width="328" height="16" rx="8" fill="#0B1F3A"/>
+<rect id="h0" x="135" y="160" width="26" height="34" rx="3" fill="#bfe0e0"/><rect id="h1" x="175" y="140" width="26" height="54" rx="3" fill="#bfe0e0"/><rect id="h2" x="215" y="150" width="26" height="44" rx="3" fill="#bfe0e0"/>
+<rect id="h3" x="255" y="120" width="26" height="74" rx="3" fill="#bfe0e0"/><rect id="h4" x="295" y="100" width="26" height="94" rx="3" fill="#bfe0e0"/>
+<polyline id="hl" pathLength="1" stroke-dasharray="1" points="135,150 188,128 228,138 268,104 335,74" fill="none" stroke="#078080" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="hd" cx="335" cy="74" r="7" fill="#6366F1"/>
+</svg>

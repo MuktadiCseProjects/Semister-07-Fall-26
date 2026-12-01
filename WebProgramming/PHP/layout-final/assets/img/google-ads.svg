@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<style>
+@keyframes k1{0%,4%{transform:scaleX(0)} 16%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#t1{transform-box:fill-box;transform-origin:left center;animation:k1 8s ease-out infinite}
+@keyframes k2{0%,14%{transform:scaleX(0)} 26%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#t2{transform-box:fill-box;transform-origin:left center;animation:k2 8s ease-out infinite}
+@keyframes k3{0%,22%{transform:scaleX(0)} 34%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#t3{transform-box:fill-box;transform-origin:left center;animation:k3 8s ease-out infinite}
+@keyframes k4{0%,30%{opacity:0} 40%,92%{opacity:1} 100%{opacity:0}}
+#r2{transform-box:fill-box;transform-origin:center;animation:k4 8s ease-out infinite}
+@keyframes k5{0%,36%{opacity:0} 46%,92%{opacity:1} 100%{opacity:0}}
+#r3{transform-box:fill-box;transform-origin:center;animation:k5 8s ease-out infinite}
+@keyframes cur{0%,40%{transform:translate(70px,110px)} 58%{transform:translate(0,0)} 62%{transform:translate(0,0) scale(.85)} 66%,92%{transform:translate(0,0) scale(1)} 100%{transform:translate(70px,110px)}}
+#cur{transform-box:fill-box;transform-origin:left top;animation:cur 8s ease-in-out infinite}
+@keyframes hl{0%,60%{stroke:#0B1F3A;fill:#fff} 66%,92%{stroke:#078080;fill:#effafa} 100%{stroke:#0B1F3A;fill:#fff}}
+#adc{animation:hl 8s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="300" rx="14" fill="#EAF3F3"/>
+<rect id="adc" x="70" y="45" width="340" height="96" rx="10" fill="#fff" stroke="#0B1F3A" stroke-width="3"/>
+<rect x="88" y="62" width="42" height="24" rx="5" fill="#078080"/><text x="109" y="79" font-family="Arial" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Ad</text>
+<rect id="t1" x="142" y="66" width="190" height="14" rx="7" fill="#0B1F3A"/><rect id="t2" x="88" y="100" width="290" height="9" rx="4" fill="#C9D6D6"/><rect id="t3" x="88" y="118" width="210" height="9" rx="4" fill="#C9D6D6"/>
+<g id="r2"><rect x="70" y="158" width="340" height="44" rx="10" fill="#fff" opacity=".75"/><rect x="88" y="174" width="200" height="10" rx="5" fill="#C9D6D6"/></g>
+<g id="r3"><rect x="70" y="214" width="340" height="44" rx="10" fill="#fff" opacity=".5"/><rect x="88" y="230" width="160" height="10" rx="5" fill="#C9D6D6"/></g>
+<polygon id="cur" points="352,110 352,160 364,148 373,168 382,164 373,144 390,144" fill="#6366F1" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+</svg>

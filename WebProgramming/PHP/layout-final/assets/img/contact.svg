@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<style>
+@keyframes k1{0%,4%{opacity:0;transform:scale(.4)} 14%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#bb1{transform-box:fill-box;transform-origin:center;animation:k1 8s ease-out infinite}
+@keyframes k2{0%,34%{opacity:0;transform:scale(.4)} 44%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#bb2{transform-box:fill-box;transform-origin:center;animation:k2 8s ease-out infinite}
+@keyframes k3{0%,44%{transform:scaleX(0)} 54%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#cl1{transform-box:fill-box;transform-origin:left center;animation:k3 8s ease-out infinite}
+@keyframes k4{0%,52%{transform:scaleX(0)} 62%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#cl2{transform-box:fill-box;transform-origin:left center;animation:k4 8s ease-out infinite}
+@keyframes bo{0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-9px)}}
+#d0{animation:bo 1.4s ease-in-out infinite;animation-delay:0.0s}
+#d1{animation:bo 1.4s ease-in-out infinite;animation-delay:0.18s}
+#d2{animation:bo 1.4s ease-in-out infinite;animation-delay:0.36s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="300" rx="14" fill="#EAF3F3"/>
+<g id="bb1"><rect x="86" y="52" width="230" height="124" rx="22" fill="#078080"/><polygon points="120,170 120,210 160,172" fill="#078080"/>
+<circle id="d0" cx="156" cy="114" r="11" fill="#fff"/><circle id="d1" cx="201" cy="114" r="11" fill="#fff"/><circle id="d2" cx="246" cy="114" r="11" fill="#fff"/></g>
+<g id="bb2"><rect x="232" y="160" width="166" height="88" rx="18" fill="#0B1F3A"/><polygon points="366,242 366,272 334,244" fill="#0B1F3A"/></g>
+<rect id="cl1" x="254" y="186" width="120" height="10" rx="5" fill="#fff"/><rect id="cl2" x="254" y="208" width="80" height="10" rx="5" fill="#8fa3bd"/>
+</svg>

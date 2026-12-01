@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<style>
+@keyframes k1{0%,4%{opacity:0;transform:scale(.4)} 16%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#m2{transform-box:fill-box;transform-origin:center;animation:k1 8s ease-out infinite}
+@keyframes k2{0%,16%{opacity:0;transform:scale(.4)} 28%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#m0{transform-box:fill-box;transform-origin:center;animation:k2 8s ease-out infinite}
+@keyframes k3{0%,26%{opacity:0;transform:scale(.4)} 38%,92%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.4)}}
+#m1{transform-box:fill-box;transform-origin:center;animation:k3 8s ease-out infinite}
+@keyframes k4{0%,36%{transform:scaleX(0)} 50%,92%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+#gl{transform-box:fill-box;transform-origin:left center;animation:k4 8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="480" height="300" rx="14" fill="#EAF3F3"/>
+<g id="m0"><circle cx="140" cy="120" r="22.099999999999998" fill="#078080"/><path d="M99.2 208.39999999999998 a40.8 47.6 0 0 1 81.6 0 z" fill="#078080"/></g><g id="m1"><circle cx="340" cy="120" r="22.099999999999998" fill="#078080"/><path d="M299.2 208.39999999999998 a40.8 47.6 0 0 1 81.6 0 z" fill="#078080"/></g><g id="m2"><circle cx="240" cy="105" r="28.6" fill="#0B1F3A"/><path d="M187.2 219.4 a52.800000000000004 61.60000000000001 0 0 1 105.60000000000001 0 z" fill="#0B1F3A"/></g><rect id="gl" x="80" y="226" width="320" height="8" rx="4" fill="#C9D6D6"/>
+</svg>
